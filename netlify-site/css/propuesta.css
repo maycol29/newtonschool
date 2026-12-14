@@ -1,0 +1,1985 @@
+
+/* =========================================================
+   NEWTON SCHOOL - PROPUESTA EDUCATIVA
+   CSS COMPLETO CORREGIDO Y SIN DUPLICADOS
+========================================================= */
+
+
+/* =========================================================
+   1. CONFIGURACIÓN GENERAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #10264d;
+    background: #ffffff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.contenedor {
+    width: min(1180px, 90%);
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   2. HEADER - ESTILO DE CONTACTO
+========================================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    background:
+        radial-gradient(
+            circle at 8% 100%,
+            rgba(255, 212, 71, 0.18) 0 55px,
+            transparent 57px
+        ),
+        radial-gradient(
+            circle at 92% 100%,
+            rgba(101, 179, 50, 0.10) 0 65px,
+            transparent 67px
+        ),
+        linear-gradient(
+            110deg,
+            #edf9ff 0%,
+            #ffffff 58%,
+            #f4fbea 100%
+        );
+
+    box-shadow: 0 3px 15px rgba(16, 38, 77, 0.06);
+}
+
+.header-contenido {
+    min-height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+.logo-imagen {
+    width: 48px;
+    height: 58px;
+
+    object-fit: contain;
+}
+
+.logo-nombre h2 {
+    color: #10264d;
+
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 1;
+
+    letter-spacing: 1px;
+}
+
+.logo-nombre span {
+    display: block;
+
+    color: #65b332;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 7px;
+    margin-top: 6px;
+}
+
+
+/* MENÚ */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 6px;
+}
+
+.menu a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 14px;
+
+    color: #172842;
+    background: rgba(255, 255, 255, 0.90);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(16, 38, 77, 0.06);
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.menu a:hover {
+    color: #0878d1;
+    background: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.10);
+}
+
+
+/* ENLACE ACTIVO SIN FONDO AZUL */
+
+.menu a.activo {
+    color: #0878d1 !important;
+    background: #ffffff !important;
+    box-shadow: 0 3px 12px rgba(16, 38, 77, 0.06) !important;
+}
+
+.menu a.activo:hover {
+    color: #0878d1 !important;
+    background: #edf8ff !important;
+}
+
+/* =========================================================
+   3. HERO - PROPUESTA EDUCATIVA
+========================================================= */
+
+.propuesta-hero {
+    position: relative;
+    overflow: hidden;
+
+    height: 440px;
+    min-height: 440px;
+
+    background:
+        radial-gradient(
+            circle at 2% 25%,
+            rgba(8, 120, 209, 0.10) 0 70px,
+            transparent 72px
+        ),
+        radial-gradient(
+            circle at 2% 85%,
+            rgba(101, 179, 50, 0.13) 0 60px,
+            transparent 62px
+        ),
+        linear-gradient(
+            110deg,
+            #edf9ff 0%,
+            #ffffff 58%,
+            #eaf8ff 100%
+        );
+}
+
+.propuesta-hero-grid {
+    position: relative;
+
+    height: 440px;
+    min-height: 440px;
+
+    display: grid;
+    grid-template-columns: 55% 45%;
+
+    align-items: stretch;
+}
+
+.propuesta-hero-texto {
+    position: relative;
+    z-index: 5;
+
+    padding: 35px 20px 145px 0;
+}
+
+
+/* ETIQUETA */
+
+.etiqueta {
+    display: inline-block;
+
+    padding: 7px 17px;
+    margin-bottom: 10px;
+
+    color: #0878d1;
+    background: #dff3ff;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.7px;
+}
+
+
+/* TÍTULO */
+
+.propuesta-hero h1 {
+    max-width: 480px;
+
+    color: #10264d;
+
+    font-size: 39px;
+    font-weight: 900;
+    line-height: 1.03;
+
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.propuesta-hero h1 span {
+    color: #65b332;
+}
+
+
+/* DESCRIPCIÓN */
+
+.propuesta-hero .descripcion {
+    max-width: 490px;
+
+    color: #40546c;
+
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   4. IMAGEN PRINCIPAL
+========================================================= */
+
+.propuesta-hero-imagen {
+    position: relative;
+    overflow: hidden;
+
+    height: 450px;
+    min-height: 450px;
+
+    background: transparent;
+
+    border-radius: 70px 0 0 70px;
+}
+
+.propuesta-hero-imagen img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: 60% center;
+}
+
+
+/* =========================================================
+   5. DECORACIONES DEL HERO
+========================================================= */
+
+.decoracion {
+    position: absolute;
+    z-index: 8;
+
+    pointer-events: none;
+}
+
+.decoracion-avion {
+    left: 3%;
+    top: 90px;
+
+    color: #0878d1;
+
+    font-size: 38px;
+
+    transform: rotate(-20deg);
+}
+
+.decoracion-sol {
+    left: 52%;
+    top: 22px;
+
+    color: #ffd11a;
+
+    font-size: 52px;
+}
+
+
+/* =========================================================
+   6. TRES TARJETAS DEL HERO
+========================================================= */
+
+.propuesta-mini-grid {
+    position: absolute;
+    z-index: 20;
+
+    left: 0;
+    bottom: 20px;
+
+    width: calc(100% + 330px);
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+.mini-card {
+    position: relative;
+
+    min-height: 125px;
+
+    padding: 17px 16px 14px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(16, 38, 77, 0.10);
+}
+
+.mini-azul {
+    background: rgba(229, 247, 255, 0.96);
+    border-bottom: 5px solid #0878d1;
+}
+
+.mini-verde {
+    background: rgba(238, 250, 226, 0.96);
+    border-bottom: 5px solid #65b332;
+}
+
+.mini-amarillo {
+    background: rgba(255, 248, 209, 0.97);
+    border-bottom: 5px solid #ffc61a;
+}
+
+.mini-icono {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 8px;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 19px;
+
+    box-shadow: 0 5px 14px rgba(16, 38, 77, 0.10);
+}
+
+.mini-card h3 {
+    color: #10264d;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    margin-bottom: 5px;
+}
+
+.mini-card p {
+    color: #40546c;
+
+    font-size: 10.5px;
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   7. METODOLOGÍA
+========================================================= */
+
+.metodologia-nueva {
+    position: relative;
+    overflow: hidden;
+
+    padding: 70px 0 85px;
+
+    background:
+        radial-gradient(
+            circle at 0% 45%,
+            rgba(255, 208, 31, 0.10) 0 115px,
+            transparent 117px
+        ),
+        linear-gradient(120deg, #ffffff, #f5fbff);
+}
+
+.metodologia-nueva-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+
+    gap: 55px;
+
+    align-items: center;
+}
+
+
+/* TEXTO DE METODOLOGÍA */
+
+.metodologia-info h2 {
+    max-width: 480px;
+
+    color: #10264d;
+
+    font-size: 44px;
+    font-weight: 900;
+    line-height: 1.05;
+
+    margin-bottom: 12px;
+}
+
+.metodologia-info h2 span {
+    color: #65b332;
+}
+
+.linea-titulo {
+    width: 80px;
+    height: 5px;
+
+    margin: 15px 0 22px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #0878d1 50%,
+        #65b332 50%
+    );
+}
+
+.metodologia-info > p:not(.etiqueta) {
+    max-width: 480px;
+
+    color: #536984;
+
+    font-size: 15px;
+    line-height: 1.65;
+
+    margin-bottom: 15px;
+}
+
+
+/* BOTÓN AZUL */
+
+.btn-azul {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 10px;
+    padding: 14px 23px;
+
+    color: #ffffff;
+    background: #0878d1;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    box-shadow: 0 8px 18px rgba(8, 120, 209, 0.18);
+
+    transition: 0.3s ease;
+}
+
+.btn-azul:hover {
+    color: #ffffff;
+    background: #075fa5;
+
+    transform: translateY(-2px);
+}
+
+.avion-metodologia {
+    margin: 15px 0 0 75%;
+
+    color: #0878d1;
+
+    font-size: 50px;
+
+    transform: rotate(-20deg);
+}
+
+
+/* TARJETAS DE METODOLOGÍA */
+
+.metodologia-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.metodo-card {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 190px;
+
+    display: grid;
+    grid-template-columns: 55% 45%;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 25px rgba(16, 38, 77, 0.10);
+}
+
+.metodo-azul {
+    background: #e8f7ff;
+    border-bottom: 5px solid #0878d1;
+}
+
+.metodo-verde {
+    background: #effae8;
+    border-bottom: 5px solid #65b332;
+}
+
+.metodo-amarillo {
+    background: #fff7d5;
+    border-bottom: 5px solid #ffbd18;
+}
+
+.metodo-morado {
+    background: #f5eaff;
+    border-bottom: 5px solid #8c45e6;
+}
+
+
+/* NÚMEROS */
+
+.numero-metodo {
+    position: absolute;
+    z-index: 5;
+
+    left: 8px;
+    top: 8px;
+
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    background: #0878d1;
+
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+
+    font-weight: 900;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.metodo-verde .numero-metodo {
+    background: #65b332;
+}
+
+.metodo-amarillo .numero-metodo {
+    background: #ffb914;
+}
+
+.metodo-morado .numero-metodo {
+    background: #8c45e6;
+}
+
+
+/* CONTENIDO DE TARJETAS */
+
+.metodo-texto {
+    padding: 58px 12px 20px 22px;
+}
+
+.metodo-icono {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+.metodo-card h3 {
+    color: #10264d;
+
+    font-size: 19px;
+    font-weight: 900;
+
+    margin-bottom: 6px;
+}
+
+.metodo-card p {
+    color: #536984;
+
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.metodo-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50px 0 0 50px;
+}
+
+
+/* =========================================================
+   8. ENFOQUE EDUCATIVO
+========================================================= */
+
+.enfoque {
+    position: relative;
+    overflow: hidden;
+
+    padding: 25px 0 70px;
+
+    background:
+        radial-gradient(
+            circle at 95% 20%,
+            rgba(101, 179, 50, 0.08) 0 100px,
+            transparent 102px
+        ),
+        #ffffff;
+}
+
+.enfoque-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+
+    gap: 45px;
+
+    align-items: center;
+}
+
+.enfoque-imagen {
+    overflow: hidden;
+
+    height: 430px;
+
+    border-radius: 0 110px 110px 0;
+
+    box-shadow: 0 15px 35px rgba(16, 38, 77, 0.12);
+}
+
+.enfoque-imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.enfoque-contenido h2 {
+    color: #10264d;
+
+    font-size: 39px;
+    line-height: 1.05;
+    font-weight: 900;
+
+    margin-bottom: 12px;
+}
+
+.enfoque-contenido h2 span {
+    display: block;
+    color: #65b332;
+}
+
+.enfoque-descripcion {
+    max-width: 580px;
+
+    color: #536984;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 27px;
+}
+
+
+/* DESARROLLO INTEGRAL */
+
+.desarrollo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 13px;
+}
+
+.desarrollo-item {
+    text-align: center;
+}
+
+.desarrollo-icono {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 10px;
+
+    border-radius: 50%;
+
+    color: #ffffff;
+    font-size: 27px;
+}
+
+.icono-azul {
+    background: #078ddd;
+}
+
+.icono-verde {
+    background: #65b332;
+}
+
+.icono-amarillo {
+    background: #ffbd16;
+}
+
+.icono-rosado {
+    background: #f33b75;
+}
+
+.desarrollo-item h3 {
+    color: #10264d;
+
+    font-size: 13px;
+    font-weight: 900;
+
+    margin-bottom: 7px;
+}
+
+.desarrollo-item p {
+    color: #61738b;
+
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   9. PILARES EDUCATIVOS
+========================================================= */
+
+.pilares {
+    position: relative;
+
+    padding: 45px 0 65px;
+
+    background: linear-gradient(
+        180deg,
+        #f6fbff,
+        #ffffff
+    );
+}
+
+.pilares-titulo {
+    margin-bottom: 25px;
+}
+
+.pilares-titulo h2 {
+    color: #10264d;
+
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.pilares-titulo h2 span {
+    color: #65b332;
+}
+
+.pilares-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 17px;
+}
+
+.pilar-card {
+    min-height: 145px;
+
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+
+    gap: 14px;
+    align-items: start;
+
+    padding: 22px 18px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(16, 38, 77, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.pilar-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 14px 30px rgba(16, 38, 77, 0.12);
+}
+
+.pilar-icono {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    font-size: 30px;
+}
+
+.pilar-azul {
+    background: #e3f4ff;
+}
+
+.pilar-rojo {
+    background: #ffe7ed;
+}
+
+.pilar-celeste {
+    background: #e2f5ff;
+}
+
+.pilar-verde {
+    background: #eaf7df;
+}
+
+.pilar-card h3 {
+    color: #10264d;
+
+    font-size: 14px;
+    line-height: 1.25;
+
+    margin-bottom: 8px;
+}
+
+.pilar-card p {
+    color: #61738b;
+
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   10. AMBIENTE ESCOLAR
+========================================================= */
+
+.ambiente {
+    position: relative;
+    overflow: hidden;
+
+    padding: 55px 0 80px;
+
+    background:
+        radial-gradient(
+            circle at 3% 90%,
+            rgba(101, 179, 50, 0.15) 0 120px,
+            transparent 122px
+        ),
+        radial-gradient(
+            circle at 96% 5%,
+            rgba(255, 199, 29, 0.18) 0 75px,
+            transparent 77px
+        ),
+        linear-gradient(
+            120deg,
+            #f8fdff,
+            #ffffff
+        );
+}
+
+.ambiente-grid {
+    display: grid;
+    grid-template-columns: 34% 66%;
+
+    gap: 30px;
+
+    align-items: center;
+}
+
+.ambiente-texto h2 {
+    color: #10264d;
+
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 1.05;
+}
+
+.ambiente-texto h2 span {
+    display: block;
+    color: #65b332;
+}
+
+.ambiente-texto > p:not(.etiqueta) {
+    color: #536984;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* FOTOGRAFÍAS */
+
+.ambiente-fotos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    align-items: center;
+    gap: 0;
+}
+
+.ambiente-foto {
+    position: relative;
+    overflow: hidden;
+
+    height: 280px;
+
+    border: 6px solid #ffffff;
+
+    box-shadow: 0 10px 25px rgba(16, 38, 77, 0.10);
+}
+
+.ambiente-foto img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.ambiente-foto-1 {
+    border-radius: 80px 25px 25px 80px;
+    transform: rotate(-2deg);
+}
+
+.ambiente-foto-2 {
+    position: relative;
+    z-index: 3;
+
+    height: 310px;
+
+    margin: 0 -12px;
+
+    border-radius: 45%;
+}
+
+.ambiente-foto-3 {
+    border-radius: 25px 80px 80px 25px;
+    transform: rotate(2deg);
+}
+
+
+/* =========================================================
+   11. FOOTER
+========================================================= */
+
+.footer {
+    position: relative;
+
+    background: #65b332;
+    color: #ffffff;
+
+    padding-top: 95px;
+}
+
+.footer-onda {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 55px;
+
+    background: #ffffff;
+
+    border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+
+.footer-contenido {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 1fr;
+
+    gap: 70px;
+
+    padding-bottom: 60px;
+}
+
+.footer-columna {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-columna h3 {
+    color: #ffffff;
+
+    font-size: 24px;
+
+    margin-bottom: 20px;
+}
+
+.footer-columna > a {
+    color: #ffffff;
+
+    font-size: 15px;
+
+    margin-bottom: 12px;
+
+    transition: opacity 0.3s ease;
+}
+
+.footer-columna > a:hover {
+    opacity: 0.7;
+}
+
+
+/* MARCA DEL FOOTER */
+
+.footer-marca {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    width: 75px;
+    height: 75px;
+
+    object-fit: contain;
+}
+
+.footer-marca h2 {
+    color: #ffffff;
+
+    font-size: 34px;
+    line-height: 1;
+
+    letter-spacing: 1px;
+}
+
+.footer-marca span {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 8px;
+
+    margin-top: 7px;
+}
+
+.footer-descripcion {
+    max-width: 340px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+
+/* REDES SOCIALES */
+
+.redes-sociales {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.red-social {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    color: #65b332;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.red-social:hover {
+    transform: translateY(-4px);
+    background: #f1f9ff;
+}
+
+
+/* DATOS DE CONTACTO DEL FOOTER */
+
+.contacto-item {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 18px;
+}
+
+.contacto-icono {
+    width: 30px;
+    flex-shrink: 0;
+
+    font-size: 23px;
+}
+
+.contacto-item strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    margin-bottom: 5px;
+}
+
+.contacto-item p {
+    color: #ffffff;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 5px;
+}
+
+
+/* WHATSAPP FLOTANTE */
+
+.whatsapp-flotante {
+    position: absolute;
+
+    right: 35px;
+    bottom: 85px;
+
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #25d366;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 35px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.whatsapp-flotante:hover {
+    transform: scale(1.10);
+    background: #1ebe5d;
+}
+
+.whatsapp-flotante i {
+    color: #ffffff;
+}
+
+
+/* COPYRIGHT */
+
+.footer-copyright {
+    background: #559c28;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+.footer-copyright p {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   12. RESPONSIVE - PANTALLAS GRANDES Y TABLETS
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .header-contenido {
+        gap: 12px;
+    }
+
+    .logo-imagen {
+        width: 43px;
+        height: 53px;
+    }
+
+    .logo-nombre h2 {
+        font-size: 22px;
+    }
+
+    .logo-nombre span {
+        font-size: 10px;
+        letter-spacing: 5px;
+    }
+
+    .menu {
+        gap: 4px;
+    }
+
+    .menu a {
+        padding: 10px 9px;
+        font-size: 10px;
+    }
+
+    .propuesta-mini-grid {
+        width: calc(100% + 250px);
+    }
+
+    .metodologia-nueva-grid {
+        gap: 30px;
+    }
+
+    .pilares-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   13. RESPONSIVE - TABLET Y MÓVILES GRANDES
+========================================================= */
+
+@media (max-width: 800px) {
+
+    /* HEADER */
+
+    .header {
+        position: relative;
+    }
+
+    .header-contenido {
+        flex-direction: row;
+        justify-content: center;
+
+        padding-top: 12px;
+        padding-bottom: 14px;
+
+        gap: 14px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .menu {
+        width: 100%;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 7px;
+    }
+
+    .menu a {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+
+    /* HERO */
+
+    .propuesta-hero {
+        height: auto;
+        min-height: 0;
+    }
+
+    .propuesta-hero-grid {
+        height: auto;
+        min-height: 0;
+
+        grid-template-columns: 1fr;
+    }
+
+    .propuesta-hero-texto {
+        padding: 35px 0 0;
+    }
+
+    .propuesta-hero h1 {
+        max-width: 600px;
+    }
+
+    .propuesta-hero .descripcion {
+        max-width: 600px;
+    }
+
+    .propuesta-hero-imagen {
+        height: 420px;
+        min-height: 420px;
+
+        margin-top: 25px;
+
+        border-radius: 50px;
+    }
+
+    .propuesta-hero-imagen img {
+        height: 420px;
+    }
+
+    .propuesta-mini-grid {
+        position: relative;
+
+        left: auto;
+        bottom: auto;
+
+        width: 100%;
+
+        grid-template-columns: 1fr;
+
+        margin: 25px 0 30px;
+    }
+
+    .mini-card {
+        min-height: 0;
+        padding: 20px;
+    }
+
+    .mini-card h3 {
+        font-size: 16px;
+    }
+
+    .mini-card p {
+        font-size: 13px;
+    }
+
+    .mini-icono {
+        width: 44px;
+        height: 44px;
+
+        font-size: 22px;
+    }
+
+    .decoracion {
+        opacity: 0.35;
+    }
+
+
+    /* METODOLOGÍA Y ENFOQUE */
+
+    .metodologia-nueva-grid,
+    .enfoque-grid,
+    .ambiente-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metodologia-nueva-grid {
+        gap: 35px;
+    }
+
+    .metodologia-info h2 {
+        max-width: 650px;
+    }
+
+    .enfoque-grid {
+        gap: 30px;
+    }
+
+    .enfoque-imagen {
+        height: 380px;
+        border-radius: 50px;
+    }
+
+    .ambiente-grid {
+        gap: 25px;
+    }
+
+    .ambiente-fotos {
+        margin-top: 15px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-contenido {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+    }
+
+    .whatsapp-flotante {
+        right: 20px;
+        bottom: 80px;
+    }
+}
+
+
+/* =========================================================
+   14. RESPONSIVE - CELULARES
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .contenedor {
+        width: 92%;
+    }
+
+
+    /* HEADER */
+
+    .header-contenido {
+        gap: 13px;
+    }
+
+    .logo-imagen {
+        width: 43px;
+        height: 48px;
+    }
+
+    .logo-nombre h2 {
+        font-size: 22px;
+    }
+
+    .logo-nombre span {
+        font-size: 10px;
+        letter-spacing: 5px;
+    }
+
+    .menu {
+        gap: 6px;
+    }
+
+    .menu a {
+        padding: 9px 10px;
+        font-size: 10px;
+
+        border-radius: 9px;
+    }
+
+
+    /* HERO */
+
+    .propuesta-hero-texto {
+        padding-top: 30px;
+    }
+
+    .propuesta-hero .etiqueta {
+        padding: 7px 12px;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .propuesta-hero h1 {
+        font-size: 34px;
+        line-height: 1.08;
+
+        letter-spacing: -0.7px;
+    }
+
+    .propuesta-hero .descripcion {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .propuesta-hero-imagen {
+        height: 300px;
+        min-height: 300px;
+
+        border-radius: 35px;
+    }
+
+    .propuesta-hero-imagen img {
+        height: 300px;
+    }
+
+    .decoracion-avion {
+        font-size: 30px;
+    }
+
+    .decoracion-sol {
+        font-size: 38px;
+    }
+
+
+    /* METODOLOGÍA */
+
+    .metodologia-nueva {
+        padding: 50px 0 60px;
+    }
+
+    .metodologia-info h2 {
+        font-size: 34px;
+    }
+
+    .metodologia-info > p:not(.etiqueta) {
+        font-size: 14px;
+    }
+
+    .metodologia-tarjetas {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .metodo-card {
+        min-height: 180px;
+    }
+
+    .metodo-card h3 {
+        font-size: 17px;
+    }
+
+    .metodo-card p {
+        font-size: 12px;
+    }
+
+    .metodo-icono {
+        font-size: 34px;
+    }
+
+    .metodo-texto {
+        padding-left: 18px;
+    }
+
+
+    /* ENFOQUE */
+
+    .enfoque {
+        padding: 20px 0 50px;
+    }
+
+    .enfoque-imagen {
+        height: 280px;
+        border-radius: 35px;
+    }
+
+    .enfoque-contenido h2 {
+        font-size: 32px;
+    }
+
+    .enfoque-descripcion {
+        font-size: 14px;
+    }
+
+    .desarrollo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 12px;
+    }
+
+    .desarrollo-item h3 {
+        font-size: 12px;
+    }
+
+    .desarrollo-item p {
+        font-size: 11px;
+    }
+
+
+    /* PILARES */
+
+    .pilares {
+        padding: 40px 0 50px;
+    }
+
+    .pilares-titulo h2 {
+        font-size: 29px;
+    }
+
+    .pilares-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .pilar-card {
+        min-height: 0;
+        padding: 18px;
+    }
+
+
+    /* AMBIENTE */
+
+    .ambiente {
+        padding: 45px 0 55px;
+    }
+
+    .ambiente-texto h2 {
+        font-size: 34px;
+    }
+
+    .ambiente-texto > p:not(.etiqueta) {
+        font-size: 14px;
+    }
+
+    .ambiente-fotos {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .ambiente-foto,
+    .ambiente-foto-2 {
+        width: 100%;
+        height: 250px;
+
+        margin: 0;
+
+        transform: none;
+
+        border-radius: 30px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding-top: 80px;
+    }
+
+    .footer-contenido {
+        grid-template-columns: 1fr;
+        gap: 35px;
+
+        padding-bottom: 45px;
+    }
+
+    .footer-columna h3 {
+        font-size: 22px;
+    }
+
+    .footer-marca h2 {
+        font-size: 29px;
+    }
+
+    .footer-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-descripcion {
+        font-size: 14px;
+    }
+
+    .whatsapp-flotante {
+        right: 15px;
+        bottom: 75px;
+
+        width: 52px;
+        height: 52px;
+
+        font-size: 29px;
+    }
+
+    .footer-copyright {
+        padding: 18px 12px;
+    }
+
+    .footer-copyright p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
+
+
+/* =========================================================
+   15. CELULARES PEQUEÑOS
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .menu a {
+        padding: 8px;
+        font-size: 9px;
+    }
+
+    .propuesta-hero h1 {
+        font-size: 30px;
+    }
+
+    .metodologia-info h2,
+    .ambiente-texto h2 {
+        font-size: 30px;
+    }
+
+    .metodo-card {
+        grid-template-columns: 54% 46%;
+    }
+
+    .metodo-texto {
+        padding: 55px 8px 15px 13px;
+    }
+
+    .metodo-card h3 {
+        font-size: 15px;
+    }
+
+    .metodo-card p {
+        font-size: 11px;
+    }
+
+    .pilar-card {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .pilar-icono {
+        width: 48px;
+        height: 48px;
+
+        font-size: 25px;
+    }
+}
+
+/* ===== MENÚ NEWTON SCHOOL ===== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #ffffff;
+    border-top: 3px solid #3f3b24;
+    box-shadow: 0 4px 18px rgba(16, 38, 77, 0.06);
+}
+
+.header-contenido {
+    width: min(1060px, 92%);
+    min-height: 75px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.logo-imagen {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo-nombre h2 {
+    margin: 0;
+    color: #10264d;
+    font-size: 27px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: 0.5px;
+}
+
+.logo-nombre span {
+    display: block;
+    margin-top: 6px;
+    color: #65b332;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 7px;
+}
+
+/* Enlaces */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+}
+
+.menu a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 17px;
+    border-radius: 30px;
+
+    color: #172842;
+    background: #ffffff;
+
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+
+    box-shadow: 0 3px 14px rgba(16, 38, 77, 0.05);
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.menu a:hover {
+    color: #0878d1;
+    background: #edf8ff;
+    transform: translateY(-1px);
+}
+
+/* Página activa */
+
+.menu a.activo {
+    color: #0878d1;
+    background: #ffffff;
+}
+
+/* Botón móvil */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 10px;
+    background: #edf8ff;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: #10264d;
+}
+
+/* ===== TABLETS Y CELULARES ===== */
+
+@media (max-width: 950px) {
+    .header-contenido {
+        gap: 12px;
+    }
+
+    .menu {
+        gap: 3px;
+    }
+
+    .menu a {
+        padding: 10px 11px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 760px) {
+    .header-contenido {
+        position: relative;
+        min-height: 70px;
+    }
+
+    .logo-imagen {
+        width: 44px;
+        height: 44px;
+    }
+
+    .logo-nombre h2 {
+        font-size: 23px;
+    }
+
+    .logo-nombre span {
+        font-size: 10px;
+        letter-spacing: 6px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-shrink: 0;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: -4.35%;
+        right: -4.35%;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+
+        padding: 15px 5%;
+        background: #ffffff;
+        box-shadow: 0 12px 18px rgba(16, 38, 77, 0.10);
+    }
+
+    .menu.abierto {
+        display: flex;
+    }
+
+    .menu a {
+        justify-content: flex-start;
+        padding: 13px 16px;
+        font-size: 14px;
+    }
+}
+

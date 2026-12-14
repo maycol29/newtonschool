@@ -1,0 +1,13 @@
+﻿.idea/
+*.iml
+target/
+build/
+out/
+node_modules/
+dist/
+.env
+*.log
+
+inicial/netlify-site/videos/
+
+inicial/src/main/resources/static/videos/

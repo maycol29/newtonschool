@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niveles Educativos - Newton School</title>
+
+    <link rel="icon" type="image/png" href="/img/LOGO2.png">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Fuentes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS (movil.css siempre al final) -->
+    <link rel="stylesheet" href="/css/estilos.css?v=202611180957">
+    <link rel="stylesheet" href="/css/niveles.css?v=202611180957">
+    <link rel="stylesheet" href="/css/movil.css?v=5">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="contenedor header-contenido">
+
+        <!-- LOGO Y NOMBRE -->
+        <a href="/" class="logo">
+            <img src="/img/LOGO2.png" alt="Newton School" class="logo-imagen">
+            <div class="logo-nombre">
+                <h2>NEWTON</h2>
+                <span>SCHOOL</span>
+            </div>
+        </a>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="menu">
+            <a href="/">Inicio</a>
+            <a href="/nosotros.html">Nosotros</a>
+            <a href="/propuesta.html">Propuesta educativa</a>
+            <a href="/niveles.html" class="activo">Niveles</a>
+            <a href="/galeria.html">Galería</a>
+            <a href="/contacto.html">Contacto</a>
+        </nav>
+
+        <!-- BOTÓN PARA CELULARES -->
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</header>
+
+
+<main class="pagina-niveles">
+
+    <!-- 1. HERO PRINCIPAL -->
+    <section class="hero-niveles">
+        <div class="contenedor hero-grid">
+            <div class="hero-texto">
+                <span class="subtitulo-manuscrito">Juntos<br>¡hacemos grandes sueños!</span>
+                <h1>Formación integral <span class="texto-verde">en cada etapa</span></h1>
+                <p>
+                    En nuestro colegio acompañamos el desarrollo de cada niño y niña desde la estimulación temprana,
+                    pasando por el nivel inicial hasta la primaria, brindando una educación de calidad, con valores y mucho amor.
+                </p>
+            </div>
+            <div class="hero-imagen">
+                <img src="/img/titulo_niveles.png" alt="Niños en Newton School" class="img-fluida">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. TARJETAS DE NIVELES -->
+    <section class="niveles">
+        <div class="contenedor niveles-grid">
+
+            <!-- TARJETA 1 (AZUL DESTACADA) -->
+            <article class="nivel-card card-azul">
+                <div class="destellos destellos-blancos">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="icono-card icono-azul">
+                    <i class="fa-solid fa-baby"></i>
+                </div>
+                <h2>Estimulación Temprana</h2>
+                <span class="nivel-edad">De 1 a 3 años</span>
+                <p>Potenciamos sus habilidades motoras, cognitivas, emocionales y sociales a través del juego y la exploración.</p>
+                <a>👶<span></span></a>
+            </article>
+
+            <!-- TARJETA 2 -->
+            <article class="nivel-card card-blanca">
+                <div class="destellos destellos-verdes">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="icono-card icono-verde">
+                    <i class="fa-solid fa-shapes"></i>
+                </div>
+                <h2>Educación Inicial</h2>
+                <span class="nivel-edad">De 3 a 5 años</span>
+                <p>Jugamos, exploramos y aprendemos para desarrollar su autonomía, creatividad, comunicación y convivencia.</p>
+                <a>🧒 🌟 <span></span></a>
+            </article>
+
+            <!-- TARJETA 3 -->
+            <article class="nivel-card card-blanca">
+                <div class="destellos destellos-verdes">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="icono-card icono-verde">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h2>Educación Primaria</h2>
+                <span class="nivel-edad">De 6 a 11 años</span>
+                <p>Formación académica sólida, con valores y habilidades para la vida, que les permite construir un mejor futuro.</p>
+                <a>🧑‍🎓 <span></span></a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- 3. DETALLE 1: ESTIMULACIÓN TEMPRANA -->
+    <section class="detalle-nivel" id="estimulacion">
+        <div class="contenedor detalle-grid">
+            <div class="detalle-imagen marco-verde">
+                <img src="/img/estimulacion.png" alt="Estimulación temprana" class="img-fluida">
+            </div>
+            <div class="detalle-texto">
+                <span class="badge-edad">1 - 3 AÑOS</span>
+                <h2>Estimulación Temprana</h2>
+                <h3>Descubriendo el mundo desde sus primeros años</h3>
+                <p>
+                    En nuestro nivel de estimulación temprana trabajamos para favorecer el desarrollo
+                    físico, cognitivo, emocional y social de cada niño y niña, a través del juego,
+                    la música y la exploración sensorial.
+                </p>
+                <ul class="lista-pildoras">
+                    <li><i class="fa-solid fa-circle-check"></i> Desarrollo psicomotor</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Estimulación sensorial</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Lenguaje y comunicación</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Coordinación y movimiento</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Seguridad y autonomía</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Socialización y afectividad</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DETALLE 2: EDUCACIÓN INICIAL -->
+    <section class="detalle-nivel" id="inicial">
+        <div class="contenedor detalle-grid reverse">
+            <div class="detalle-texto">
+                <span class="badge-edad">3 - 5 AÑOS</span>
+                <h2>Educación Inicial</h2>
+                <h3>Aprendemos jugando, creciendo y descubriendo</h3>
+                <p>
+                    En esta etapa fortalecemos la autonomía, la creatividad y la comunicación,
+                    mediante actividades lúdicas y experiencias significativas que preparan
+                    para la vida escolar.
+                </p>
+                <ul class="lista-pildoras">
+                    <li><i class="fa-solid fa-circle-check"></i> Comunicación y lenguaje</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Pensamiento lógico</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Creatividad y expresión</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Psicomotricidad</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Autonomía personal</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Convivencia y valores</li>
+                </ul>
+            </div>
+            <div class="detalle-imagen marco-verde">
+                <img src="/img/iniciales.png" alt="Educación inicial" class="img-fluida">
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. DETALLE 3: EDUCACIÓN PRIMARIA -->
+    <section class="detalle-nivel" id="primaria">
+        <div class="contenedor detalle-grid">
+            <div class="detalle-imagen marco-azul">
+                <img src="/img/primaria.png" alt="Educación primaria" class="img-fluida">
+            </div>
+            <div class="detalle-texto">
+                <span class="badge-edad badge-azul">6 - 11 AÑOS</span>
+                <h2>Educación Primaria</h2>
+                <h3>Preparamos para un gran futuro</h3>
+                <p>
+                    Brindamos una formación integral, con enfoque en el desarrollo académico,
+                    emocional y social, fomentando la responsabilidad, el pensamiento crítico
+                    y la creatividad.
+                </p>
+                <ul class="lista-pildoras">
+                    <li><i class="fa-solid fa-circle-check"></i> Comunicación y lenguaje</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Pensamiento matemático</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Ciencia y tecnología</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Formación en valores</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Trabajo colaborativo</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Educación física y artística</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER NEWTON SCHOOL -->
+<footer class="footer">
+
+    <div class="footer-onda"></div>
+
+    <div class="contenedor footer-contenido">
+
+        <!-- COLUMNA 1: MARCA -->
+        <div class="footer-columna footer-colegio">
+
+            <div class="footer-marca">
+                <img src="/img/LOGO2.png" alt="Newton School" class="footer-logo">
+                <div>
+                    <h2>NEWTON</h2>
+                    <span>SCHOOL</span>
+                </div>
+            </div>
+
+            <p class="footer-descripcion">
+                Nuestro propósito es brindar a los más pequeños
+                una formación integral en espacios diseñados
+                para su desarrollo y crecimiento.
+            </p>
+
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com/profile.php?id=61582493525508" target="_blank" rel="noopener noreferrer" class="red-social" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/newtonschool.huacho/" target="_blank" rel="noopener noreferrer" class="red-social" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@newton.school.hua" target="_blank" rel="noopener noreferrer" class="red-social" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://www.youtube.com/@freddycanamero8059" target="_blank" rel="noopener noreferrer" class="red-social" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- COLUMNA 2: AVISOS LEGALES -->
+        <div class="footer-columna footer-legal">
+            <h3>Avisos legales</h3>
+            <a href="#">Aviso Legal</a>
+            <a href="#">Políticas de Privacidad</a>
+            <a href="#">Políticas de Cookies</a>
+        </div>
+
+        <!-- COLUMNA 3: CONTACTO -->
+        <div class="footer-columna footer-contacto">
+            <h3>Contacto</h3>
+
+            <div class="contacto-item">
+                <div class="contacto-icono"><i class="fa-regular fa-envelope"></i></div>
+                <div>
+                    <strong>Correo</strong>
+                    <p><a href="mailto:newtonschoolhuacho@gmail.com">newtonschoolhuacho@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="contacto-item">
+                <div class="contacto-icono"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                    <strong>Teléfono</strong>
+                    <p>
+                        <a href="https://wa.me/51955427327" target="_blank" rel="noopener noreferrer">955 427 327</a>
+                        /
+                        <a href="https://wa.me/51943092276" target="_blank" rel="noopener noreferrer">943 092 276</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="contacto-item">
+                <div class="contacto-icono"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                    <strong>Dirección</strong>
+                    <p>Av.Prolongacion Salaverry N°142,</p>
+                    <p>Av.Moore 331 (Frente al IPD)</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a href="https://api.whatsapp.com/send?phone=51937714816&text=Hola%2C%20deseo%20informaci%C3%B3n%20sobre%20Newton%20School"
+       target="_blank" rel="noopener noreferrer" class="whatsapp-flotante" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- DERECHOS RESERVADOS -->
+    <div class="footer-copyright">
+        <p>© 2026 Newton School. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+
+<!-- MENÚ MÓVIL (quítalo si ya tienes un script que abre el menú) -->
+<script>
+    const boton = document.getElementById('menuToggle');
+    const menu = document.querySelector('.menu');
+    boton.addEventListener('click', () => {
+        const abierto = boton.getAttribute('aria-expanded') === 'true';
+        boton.setAttribute('aria-expanded', String(!abierto));
+        menu.classList.toggle('abierto', !abierto);
+    });
+</script>
+
+</body>
+</html>
