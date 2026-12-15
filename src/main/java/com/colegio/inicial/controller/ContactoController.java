@@ -6,6 +6,8 @@ import com.colegio.inicial.service.ContactoService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/api/contactos")
 public class ContactoController {
@@ -19,5 +21,10 @@ public class ContactoController {
     @PostMapping
     public ContactoResponse crear(@Valid @RequestBody ContactoRequest request) {
         return service.crear(request);
+    }
+
+    @GetMapping
+    public List<ContactoResponse> listar() {
+        return service.listar();
     }
 }

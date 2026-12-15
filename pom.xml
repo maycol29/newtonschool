@@ -48,6 +48,13 @@
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
 
+		<!-- Compatibilidad con MariaDB 10.4 -->
+		<dependency>
+			<groupId>org.hibernate.orm</groupId>
+			<artifactId>hibernate-community-dialects</artifactId>
+			<version>7.4.5.Final</version>
+		</dependency>
+
 		<!-- DevTools -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
@@ -104,6 +111,30 @@
 	</dependencies>
 
 	<build>
+		<resources>
+			<resource>
+				<directory>src/main/resources</directory>
+			</resource>
+			<!-- Share Netlify assets with Spring while retaining the Spring-specific variants. -->
+			<resource>
+				<directory>netlify-site</directory>
+				<targetPath>static</targetPath>
+				<includes>
+					<include>css/**</include>
+					<include>galeriafotos/**</include>
+					<include>img/**</include>
+					<include>js/**</include>
+					<include>videos/**</include>
+				</includes>
+				<excludes>
+					<exclude>css/estilos.css</exclude>
+					<exclude>css/movil.css</exclude>
+					<exclude>css/nosotros.css</exclude>
+					<exclude>js/contacto.js</exclude>
+					<exclude>js/script.js</exclude>
+				</excludes>
+			</resource>
+		</resources>
 		<plugins>
 
 			<!-- Plugin Spring Boot -->

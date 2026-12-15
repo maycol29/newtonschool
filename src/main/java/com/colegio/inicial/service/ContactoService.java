@@ -6,6 +6,8 @@ import com.colegio.inicial.model.Contacto;
 import com.colegio.inicial.repository.ContactoRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 public class ContactoService {
 
@@ -28,6 +30,14 @@ public class ContactoService {
         Contacto guardado = repository.save(contacto);
 
         return convertirResponse(guardado);
+    }
+
+    public List<ContactoResponse> listar() {
+
+        return repository.findAll()
+                .stream()
+                .map(this::convertirResponse)
+                .toList();
     }
 
     private ContactoResponse convertirResponse(Contacto contacto) {

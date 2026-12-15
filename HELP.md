@@ -1,4 +1,25 @@
-# Getting Started
+# Newton School
+
+## Desarrollo local
+
+El proyecto requiere JDK 21. Ejecuta las pruebas y arranca Spring Boot desde la raíz:
+
+```powershell
+.\mvnw.cmd clean test
+.\mvnw.cmd spring-boot:run
+```
+
+La conexión a MariaDB se configura mediante las variables de entorno `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`; no guardes sus valores en el repositorio.
+
+Los recursos compartidos de la web tienen como fuente `netlify-site/`. Maven los publica automáticamente en los recursos estáticos de Spring Boot; las variantes de CSS y JavaScript específicas de Spring permanecen en `src/main/resources/static/`.
+
+## Netlify y video
+
+`netlify.toml` publica `netlify-site/`. El video local se conserva en `netlify-site/videos/`, está excluido de Git por superar los 100 MiB y no estará disponible en despliegues basados en Git hasta alojarlo externamente y sustituir sus referencias.
+
+---
+
+## Referencias de Spring Boot
 
 ### Reference Documentation
 For further reference, please consider the following sections:
@@ -29,4 +50,3 @@ Due to Maven's design, elements are inherited from the parent POM to the project
 While most of the inheritance is fine, it also inherits unwanted elements like `<license>` and `<developers>` from the parent.
 To prevent this, the project POM contains empty overrides for these elements.
 If you manually switch to a different parent and actually want the inheritance, you need to remove those overrides.
-
